@@ -1,0 +1,99 @@
+h1{
+    font-family: Georgia, serif;
+    font-size: larger;
+    font-weight: bold;
+    color: black;
+}
+
+body{
+    background-image: url('beautiful-cubism-graffiti.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+div{
+    border:initial #ff0000;
+    height: 50%;
+    width: 500px;
+    margin: 10%;
+    padding: 20%;
+    background-color:#B05F03;
+    
+
+}
+
+
+.button{
+    color: black;
+    font-style: italic;
+    height: 40px;
+    width: 80px;
+    background-color: antiquewhite;
+}
+
+#firstname{
+    height: 20px;
+    width:160px;
+    display: block;
+}
+
+#secondname{
+    height:20px;
+    width: 160px;
+    display: block;
+}
+
+#country{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#phone{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#email{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#password{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#confirmpassword{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#address{
+    height: 20px;
+    width: 160px;
+    display: block;
+}
+
+#zipcode{
+    height: 20px;
+    width: 160px;
+    display:block; 
+}    
+
+
+div img{
+    float:inline-end;
+    height: 460px;
+    width: 300px;
+}
+
+
+
+
+
